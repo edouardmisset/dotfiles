@@ -241,8 +241,6 @@ cask "spotify"
 cask "suspicious-package"
 # Quicklook extension for source files
 cask "syntax-highlight"
-# Minimal GUI for AI code agents
-cask "t3-code"
 # Open-source BitTorrent client
 cask "transmission"
 # Open-source code editor
@@ -264,12 +262,12 @@ mas "Mactracker", id: 430255202
 mas "MindNode Classic", id: 1289197285
 mas "MindNode Classic", id: 1289197285
 mas "Name Mangler 3", id: 603637384
-mas "Numbers", id: 361304891
 mas "Numbers", id: 409203825
+mas "Numbers", id: 361304891
 mas "OmniFocus", id: 1346203938
 mas "One Thing", id: 1604176982
-mas "Pages", id: 361309726
 mas "Pages", id: 409201541
+mas "Pages", id: 361309726
 mas "Pandan", id: 1569600264
 mas "PrettyJSON for Safari", id: 1445328303
 mas "RetroArch", id: 6499539433

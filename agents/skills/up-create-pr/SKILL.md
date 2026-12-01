@@ -91,7 +91,7 @@ Ready for review
 
 ```txt
 Hi @frontend,
-Here is a [PR](<PR_URL>) for you to review.
+Here is a [PR_NAME](<PR_URL>) for you to review, please.
 The PR takes place in the workflow table of `publishr-admin-web`, where we needed to add an extra column for tracking shipping status as we are now shipping items.
 In order to do that, we modified the relevant components (`<component-files-name>`) and updated the necessary styles (`<style-files-name>`).
 Please pay particular attention to the changes in the workflow table initialization.
